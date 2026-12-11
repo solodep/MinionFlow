@@ -61,3 +61,6 @@ local.properties
 
 ### Stray log files ###
 *.log
+
+# Ignore entire .idea directory
+.idea/
